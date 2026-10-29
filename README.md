@@ -125,21 +125,6 @@ Collects information about Google My Business listings. Useful for experiments a
 
 ---
 
-## GitHub Stats
-<!---
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jrutkarss&show_icons=true&theme=radical&count_private=true&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jrutkarss&layout=compact&theme=radical" />
-</div>
------>
-<div align="center">
-<a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak" /></a>
-</div>
-
-[![Utkarsh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=jrutkarss)](https://github.com/jrutkarss/github-readme-activity-graph)
-
----
-
 ## Connect
 
 <p align="center">
