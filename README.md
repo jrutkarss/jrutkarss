@@ -3,7 +3,7 @@
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Founder+%40+Easik;CRM%2FERP+Systems+%26+Automation+Bots;Machine+Learning+%26+Kaggle+Competitor;Cloud+%26+DevSecOps+Engineer" alt="Typing SVG" />
-</p>
+</p> 
 
 ---
 
